@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Shop Receipt System terminal preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1727"/>
+      <stop offset="1" stop-color="#0d2b2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <g opacity=".18" stroke="#2dd4bf" stroke-width="1">
+    <path d="M0 60h640M0 120h640M0 180h640M0 240h640M0 300h640"/>
+    <path d="M80 0v360M160 0v360M240 0v360M320 0v360M400 0v360M480 0v360M560 0v360"/>
+  </g>
+  <rect x="96" y="42" width="448" height="276" rx="14" fill="#0a1220" stroke="#2dd4bf" stroke-opacity=".35"/>
+  <circle cx="120" cy="64" r="5" fill="#f87171"/>
+  <circle cx="138" cy="64" r="5" fill="#fbbf24"/>
+  <circle cx="156" cy="64" r="5" fill="#2dd4bf"/>
+  <text x="180" y="68" fill="#94a3b8" font-family="monospace" font-size="11">shop_receipt_system.py</text>
+  <path d="M96 84h448" stroke="#2dd4bf" stroke-opacity=".18"/>
+  <g font-family="monospace" font-size="12">
+    <text x="122" y="114" fill="#2dd4bf">$ python shop_receipt_system.py</text>
+    <text x="122" y="140" fill="#e2e8f0">CUSTOMER RECEIPT</text>
+    <text x="122" y="164" fill="#64748b">--------------------------------------------</text>
+    <text x="122" y="188" fill="#cbd5e1">Item              Price     Qty     Cost</text>
+    <text x="122" y="212" fill="#94a3b8">Keyboard          3500      1     3500</text>
+    <text x="122" y="236" fill="#94a3b8">USB Cable          600      2     1200</text>
+    <text x="122" y="260" fill="#64748b">--------------------------------------------</text>
+    <text x="122" y="284" fill="#2dd4bf">TOTAL: Ksh. 4700.00   Balance: Ksh. 300.00</text>
+  </g>
+</svg>

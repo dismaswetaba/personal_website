@@ -1,30 +1,22 @@
-# Dismas Wetaba | Web Developer Portfolio
+# Dismas Wetaba | Web Developer, Backend & Software Engineer Portfolio
 
-**Building practical web experiences through clean code, problem-solving, and continuous learning.**
+**Fast, responsive web interfaces. Reliable Python backends. Clean, maintainable code.**
 
-Welcome to my developer portfolio repository! This project showcases my web development journey, technical skills, and selected programming projects.
+Welcome to my developer portfolio repository. It showcases who I am, my web and backend engineering skills, the services I offer and selected programming projects.
 
-I'm Dismas Wetaba, a Computer Science student at Meru University of Science and Technology, focused on developing practical skills in web development and software engineering.
-
-I'm particularly interested in creating clean, accessible, and user-friendly websites that help individuals and businesses establish their online presence.
+I'm Dismas Wetaba, a web developer, backend engineer and software engineer based in Meru, Kenya, and a Computer Science student at Meru University of Science and Technology. I build both the front end (HTML5, CSS3, JavaScript) and the server side (Python, FastAPI, Flask, REST APIs, data handling), with a focus on performance, accessibility and practical problem solving.
 
 ---
 
-## About Me
+## At a Glance
 
-I'm an aspiring web developer with a growing foundation in HTML, CSS, Python, and programming fundamentals.
-
-I enjoy turning ideas into practical digital solutions, exploring how software works, and improving my problem-solving abilities through hands-on projects.
-
-My current development focus includes:
-
-- Building structured websites using HTML5.
-- Creating attractive layouts and responsive interfaces using CSS3.
-- Developing programming solutions with Python.
-- Using Git and GitHub to manage and showcase development projects.
-- Continuously improving code quality and development practices.
-
-I'm open to learning opportunities, collaborations, and suitable entry-level web development projects.
+| Detail | Information |
+|---|---|
+| Role | Web Developer, Backend Engineer & Software Engineer |
+| Education | BSc Computer Science, Meru University of Science and Technology |
+| Location | Meru, Kenya |
+| Focus | Responsive web interfaces, Python/FastAPI/Flask backends, APIs, performance |
+| Availability | Open to project enquiries and collaborations |
 
 ---
 
@@ -32,28 +24,23 @@ I'm open to learning opportunities, collaborations, and suitable entry-level web
 
 | Category | Technologies and Skills |
 |---|---|
-| Frontend Development | HTML5, CSS3 |
-| Programming | Python, C (beginner) |
-| Development Tools | Visual Studio Code |
-| Version Control | Git, GitHub |
-| Operating System | Linux (Ubuntu) |
-| Other Knowledge | Programming logic, problem-solving, Microsoft Access |
+| Front-End Engineering | HTML5, CSS3, JavaScript, Flexbox, CSS Grid, responsive design, accessibility, asset optimisation |
+| Backend Engineering | Python, FastAPI, Flask, REST APIs, JSON, input validation, file I/O, authentication basics |
+| Data & Databases | SQL and relational database concepts, CRUD operations, data structures |
+| Tools & Workflow | Git, GitHub, GitHub Pages, Linux (Ubuntu), Visual Studio Code, testing |
 
 ---
 
 ## Featured Projects
 
-Here are some of the practical projects I've developed while strengthening my programming and web development skills.
-
 ### 1. E-commerce Website
 
-A practice e-commerce website designed to present products across different categories, including electronics, clothing, and vehicles.
+A responsive storefront presenting products across categories, with structured navigation and WhatsApp ordering links.
 
 **Key Features**
-- Product presentation and categorisation.
-- WhatsApp ordering links.
-- Structured website navigation.
-- Product enquiry functionality through WhatsApp.
+- Product presentation and categorisation
+- WhatsApp ordering and enquiry links
+- Mobile-friendly, responsive layouts
 
 **Technologies:** HTML5, CSS3
 
@@ -65,70 +52,62 @@ A practice e-commerce website designed to present products across different cate
 
 ### 2. Shop Receipt System
 
-A Python application developed to handle basic shop transactions and generate formatted customer receipts.
+A Python backend-style application that handles shop transactions and generates formatted customer receipts.
 
 **Key Features**
-- Collects customer information.
-- Records purchased items.
-- Calculates transaction totals.
-- Accepts payment amounts.
-- Calculates customer balances.
-- Checks for underpayment.
+- Authentication and strict input validation
+- Cart item recording and total calculation
+- Payment, balance and underpayment checks
+- Formatted receipt saved to a text file
 
 **Technology:** Python
 
-**Source Code:** [Add Repository Link]
+**Source Code:** [View Repository](https://github.com/dismaswetaba/shop-receipt-system/) · [Local file](dismas_projects/shop_receipt_system.py)
 
 ---
 
 ### 3. User Configuration Manager
 
-A Python application that allows users to manage configuration settings through basic operations.
+A Python application for managing configuration settings through CRUD operations.
 
 **Key Features**
-- Add new configuration settings.
-- Update existing settings.
-- Delete settings.
-- View stored configurations.
-- Check whether a setting exists before performing an operation.
+- Add, update, delete and view settings
+- Duplicate and existence checks before changes
+- Normalised keys and clear status feedback
 
 **Technologies:** Python, Dictionaries
 
-**Source Code:** [Add Repository Link]
+**Source Code:** [View Repository](https://github.com/dismaswetaba/user-configuration-manager/) · [Local file](dismas_projects/user_configuration_manager.py)
 
 ---
 
 ## Portfolio Website
 
-This repository contains the source code for my personal portfolio website.
-
-The website is organised into the following sections:
+This repository contains the source code of my personal portfolio.
 
 | Page | Description |
 |---|---|
-| Home | Introduction and overview of my work |
-| About | Educational background, interests, and skills |
-| Services | Web development services |
-| Projects | Selected programming and web development projects |
-| Contact | Contact information and enquiry options |
+| Home (`index.html`) | Introduction, at-a-glance info, engineering capabilities, featured projects |
+| About (`about1.html`) | Education, web & backend skills, working process |
+| Services (`services1.html`) | Website development, Python backends & APIs, performance tuning |
+| Projects (`projects1.html`) | Selected web and backend projects |
+| Contact (`contact1.html`) | Contact details and project enquiry form |
 
-### Website Technologies
+### Performance Notes
 
-- HTML5
-- CSS3
-- Git and GitHub
-- GitHub Pages
+- Zero JavaScript and zero third-party runtime requests.
+- Self-hosted variable font (`assets/fonts/plus-jakarta-sans-latin.woff2`, ~27 KB).
+- Optimised WebP images with JPEG/PNG fallbacks, `width`/`height` attributes and lazy loading below the fold.
+- All original page filenames, asset paths and external links are preserved.
 
 ---
 
 ## Getting Started
 
-To explore or run this project locally:
-
 **1. Clone the repository**
 
 ```bash
-git https://github.com/dismaswetaba/personal_website.git
+git clone https://github.com/dismaswetaba/personal_website.git
 ```
 
 **2. Navigate into the project directory**
@@ -137,15 +116,7 @@ git https://github.com/dismaswetaba/personal_website.git
 cd personal_website
 ```
 
-**3. Open the project in Visual Studio Code**
-
-```bash
-code .
-```
-
-**4. Run the website**
-
-Open `index.html` in your browser, or use the Live Server extension in Visual Studio Code.
+**3. Open `index.html` in your browser**, or use the Live Server extension in Visual Studio Code.
 
 ---
 
@@ -155,15 +126,22 @@ Open `index.html` in your browser, or use the Live Server extension in Visual St
 personal_website/
 │
 ├── index.html
-├── about.html
+├── about1.html
 ├── services1.html
 ├── projects1.html
 ├── contact1.html
 │
 ├── styles.css
+├── favicon.svg
+├── og-image.jpg
+├── robots.txt
+├── sitemap.xml
+├── llms.txt
 │
-├── website_images/
+├── assets/fonts/
+│   └── plus-jakarta-sans-latin.woff2
 │
+├── website_images/        # Optimised images (JPEG/PNG + WebP + SVG previews)
 ├── dismas_projects/
 │   ├── shop_receipt_system.py
 │   └── user_configuration_manager.py
@@ -173,35 +151,13 @@ personal_website/
 
 ---
 
-## Current Development Goals
-
-I'm continuously improving this portfolio and expanding my technical abilities.
-
-My upcoming areas of improvement include:
-
-- Completing and refining the website's CSS design.
-- Improving responsive layouts for mobile, tablet, and desktop.
-- Enhancing website accessibility and usability.
-- Learning JavaScript to introduce interactive functionality.
-- Building more practical programming projects.
-- Improving code organisation and maintainability.
-
----
-
 ## Let's Connect
 
-I'm interested in connecting with developers, potential clients, and people working on practical technology projects.
-
+- **Portfolio:** [dismaswetaba.github.io/personal_website](https://dismaswetaba.github.io/personal_website/)
 - **GitHub:** [github.com/dismaswetaba](https://github.com/dismaswetaba)
-- **Portfolio:** Add your deployed portfolio URL here.
-- **Email:** Add your professional email address here.
+- **Email:** [dismaswetaba76@gmail.com](mailto:dismaswetaba76@gmail.com)
+- **WhatsApp:** [+254 704 993 601](https://wa.me/254704993601)
 
 For project enquiries and collaboration opportunities, feel free to get in touch.
-
----
-
-**Thank you for visiting my portfolio!**
-
-If you find my work interesting, feel free to explore the repositories and follow my development journey.
 
 © 2026 Dismas Wetaba. All rights reserved.

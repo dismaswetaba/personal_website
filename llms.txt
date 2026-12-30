@@ -1,9 +1,18 @@
 # Dismas Wetaba
 
-> Dismas Wetaba is a computer science student at Meru University, Kenya, building web and backend software projects with Python, Flask and JavaScript.
+> Dismas Wetaba is a Web Developer, Backend Engineer and Software Engineer in Meru, Kenya, and a Computer Science student at Meru University of Science and Technology. He builds responsive websites and web interfaces as well as Python, FastAPI and Flask backends, REST APIs and practical software.
 
 ## Main pages
-- [Portfolio home](https://dismaswetaba.github.io/personal_website/): About, skills, projects and contact details
+- [Portfolio home](https://dismaswetaba.github.io/personal_website/): Introduction, engineering skills, services, projects and contact details
+- [About](https://dismaswetaba.github.io/personal_website/about1.html): Education, web and backend skills, FAQ, working process
+- [Services](https://dismaswetaba.github.io/personal_website/services1.html): Website development, Python/FastAPI/Flask backends and APIs, performance optimisation
+- [Projects](https://dismaswetaba.github.io/personal_website/projects1.html): E-commerce website, Shop Receipt System, User Configuration Manager
+- [Contact](https://dismaswetaba.github.io/personal_website/contact1.html): Email, phone, WhatsApp and GitHub
+
+## Roles
+- Web Developer: responsive, accessible, fast websites using HTML5, CSS3 and JavaScript
+- Backend Engineer: Python, FastAPI, Flask, REST APIs, JSON, input validation and file persistence
+- Software Engineer: clean modular code, data structures, SQL concepts, testing and Git workflows
 
 ## Links
 - [GitHub profile](https://github.com/dismaswetaba): Source code of projects
