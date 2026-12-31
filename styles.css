@@ -33,6 +33,7 @@
     --radius: 16px;
     --transition: 0.25s ease;
     --container: 1140px;
+    --ticker-h: 42px;
 }
 
 *, *::before, *::after {
@@ -43,7 +44,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 90px;
+    scroll-padding-top: calc(var(--ticker-h) + 90px);
 }
 
 body {
@@ -160,7 +161,10 @@ section {
    ========================================================= */
 
 .ticker {
-    height: 42px;
+    position: sticky;
+    top: 0;
+    z-index: 1100;
+    height: var(--ticker-h);
     display: flex;
     align-items: center;
     overflow: hidden;
@@ -216,7 +220,7 @@ section {
 
 .header {
     position: sticky;
-    top: 0;
+    top: var(--ticker-h);
     z-index: 1000;
     background: rgba(7, 13, 23, 0.88);
     backdrop-filter: blur(14px);
@@ -1345,8 +1349,12 @@ select:focus-visible {
         padding: 62px 5%;
     }
 
+    :root {
+        --ticker-h: 36px;
+    }
+
     .ticker {
-        height: 36px;
+        height: var(--ticker-h);
     }
 
     .ticker-group {
